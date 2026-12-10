@@ -246,3 +246,17 @@ body {
   padding: 2px 8px;
   font-size: 0.9rem;
 }
+
+/* Pie de página con logo */
+.page-footer {
+  text-align: center;
+  padding: 35px 0 15px;
+}
+
+.footer-logo {
+  display: block;
+  width: 70%;
+  max-width: 280px;
+  height: auto;
+  margin: 0 auto;
+}
