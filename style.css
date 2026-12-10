@@ -247,16 +247,11 @@ body {
   font-size: 0.9rem;
 }
 
-/* Pie de página con logo */
-.page-footer {
-  text-align: center;
-  padding: 35px 0 15px;
-}
-
-.footer-logo {
+/* Logo en el encabezado */
+.header-logo {
   display: block;
-  width: 70%;
-  max-width: 280px;
+  width: 75%;
+  max-width: 300px;
   height: auto;
   margin: 0 auto;
 }
